@@ -2,7 +2,7 @@
 /* Gemling Towers : jouable hors ligne une fois installé (08/11, docs/V1.md « Jouer sur téléphone »).
    La page passe par le réseau d'abord (une nouvelle version arrive dès qu'on est en ligne), le cache sinon ;
    les polices et les icônes viennent du cache et se rafraîchissent en arrière-plan. */
-const CACHE = "gemling-v0.9.2";
+const CACHE = "gemling-v0.9.3";
 const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
 /* Le navigateur range les caches par site, pas par dossier : sur yrodill.github.io, le jeu les partage avec les
    autres jeux publiés à la même adresse (Nostalgia). Au ménage, on ne supprime donc que nos propres anciens caches,
